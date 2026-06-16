@@ -1,0 +1,76 @@
+governorate,district,property_type,rental_rate_bhdinar_sqm,vacancy_rate,avg_lease_term_years,service_charge_percentage
+Capital,Manama,Mall,15.22,0.09,4,0.05
+Capital,Manama,High Street,10.24,0.22,3,0.11
+Capital,Manama,Commercial Complex,11.38,0.19,2,0.14
+Capital,Seef,Mall,16.64,0.02,4,0.09
+Capital,Seef,High Street,11.0,0.12,4,0.13
+Capital,Seef,Commercial Complex,15.9,0.08,4,0.09
+Capital,Diplomatic Area,Mall,22.06,0.03,5,0.12
+Capital,Diplomatic Area,High Street,15.1,0.15,3,0.11
+Capital,Diplomatic Area,Commercial Complex,14.54,0.1,1,0.14
+Capital,Hoora,Mall,20.55,0.08,2,0.06
+Capital,Hoora,High Street,13.9,0.22,4,0.15
+Capital,Hoora,Commercial Complex,16.01,0.11,2,0.07
+Capital,Adliya,Mall,20.36,0.1,2,0.14
+Capital,Adliya,High Street,14.15,0.09,2,0.13
+Capital,Adliya,Commercial Complex,13.84,0.18,4,0.09
+Muharraq,Muharraq City,Mall,17.46,0.16,4,0.07
+Muharraq,Muharraq City,High Street,11.65,0.25,2,0.11
+Muharraq,Muharraq City,Commercial Complex,13.08,0.19,1,0.06
+Muharraq,Arad,Mall,12.94,0.21,2,0.07
+Muharraq,Arad,High Street,8.76,0.11,4,0.11
+Muharraq,Arad,Commercial Complex,10.97,0.22,1,0.13
+Muharraq,Hidd,Mall,14.39,0.07,3,0.09
+Muharraq,Hidd,High Street,8.24,0.22,4,0.13
+Muharraq,Hidd,Commercial Complex,12.29,0.18,1,0.06
+Muharraq,Galali,Mall,12.14,0.08,2,0.08
+Muharraq,Galali,High Street,10.32,0.18,2,0.08
+Muharraq,Galali,Commercial Complex,10.82,0.1,3,0.08
+Muharraq,Busaiteen,Mall,14.55,0.15,3,0.07
+Muharraq,Busaiteen,High Street,10.87,0.21,1,0.12
+Muharraq,Busaiteen,Commercial Complex,13.3,0.04,2,0.07
+Northern,Budaiya,Mall,14.09,0.2,4,0.1
+Northern,Budaiya,High Street,9.89,0.16,4,0.11
+Northern,Budaiya,Commercial Complex,12.8,0.08,2,0.13
+Northern,Jannusan,Mall,10.05,0.13,2,0.05
+Northern,Jannusan,High Street,7.07,0.15,1,0.08
+Northern,Jannusan,Commercial Complex,8.89,0.05,5,0.1
+Northern,Hamala,Mall,10.36,0.19,5,0.12
+Northern,Hamala,High Street,8.4,0.03,4,0.14
+Northern,Hamala,Commercial Complex,9.91,0.05,3,0.11
+Northern,Saar,Mall,10.71,0.19,3,0.14
+Northern,Saar,High Street,7.54,0.14,3,0.12
+Northern,Saar,Commercial Complex,9.97,0.09,3,0.07
+Northern,Jasra,Mall,9.56,0.1,2,0.13
+Northern,Jasra,High Street,8.09,0.1,4,0.1
+Northern,Jasra,Commercial Complex,9.36,0.08,2,0.14
+Southern,Riffa,Mall,7.93,0.17,3,0.06
+Southern,Riffa,High Street,5.66,0.09,5,0.11
+Southern,Riffa,Commercial Complex,6.18,0.17,5,0.09
+Southern,Awali,Mall,10.14,0.23,3,0.09
+Southern,Awali,High Street,6.62,0.21,5,0.08
+Southern,Awali,Commercial Complex,8.4,0.16,5,0.09
+Southern,Isa Town,Mall,8.12,0.07,4,0.06
+Southern,Isa Town,High Street,5.16,0.09,1,0.09
+Southern,Isa Town,Commercial Complex,8.07,0.17,3,0.11
+Southern,Zallaq,Mall,7.73,0.22,1,0.08
+Southern,Zallaq,High Street,4.86,0.16,1,0.15
+Southern,Zallaq,Commercial Complex,5.64,0.2,5,0.08
+Southern,Durrat Al Bahrain,Mall,6.32,0.15,3,0.15
+Southern,Durrat Al Bahrain,High Street,4.34,0.14,2,0.15
+Southern,Durrat Al Bahrain,Commercial Complex,6.09,0.11,2,0.08
+Central,Juffair,Mall,24.01,0.21,5,0.05
+Central,Juffair,High Street,18.22,0.18,2,0.06
+Central,Juffair,Commercial Complex,18.12,0.1,4,0.08
+Central,Zinj,Mall,23.64,0.2,3,0.1
+Central,Zinj,High Street,16.65,0.12,4,0.12
+Central,Zinj,Commercial Complex,16.87,0.13,5,0.12
+Central,Tubli,Mall,18.06,0.14,3,0.1
+Central,Tubli,High Street,11.57,0.09,1,0.09
+Central,Tubli,Commercial Complex,16.0,0.05,3,0.08
+Central,Sanad,Mall,23.04,0.08,2,0.13
+Central,Sanad,High Street,16.66,0.23,5,0.09
+Central,Sanad,Commercial Complex,20.38,0.1,5,0.06
+Central,Isa Town,Mall,17.11,0.15,3,0.08
+Central,Isa Town,High Street,12.07,0.24,3,0.14
+Central,Isa Town,Commercial Complex,14.67,0.12,3,0.07

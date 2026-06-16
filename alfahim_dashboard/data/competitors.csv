@@ -1,0 +1,53 @@
+brand,location_name,location_type,governorate,latitude,longitude,store_size_sqm,years_in_operation,price_segment,product_overlap
+GAP,Bahrain World Trade Center,Mall,Capital,26.207566878360687,50.58857610764562,378,8,Budget,0.8
+Massimo Dutti,Seef Mall,Mall,Capital,26.23158686519364,50.61028455103105,780,5,Luxury,0.16
+Banana Republic,Bab Al Bahrain,Mall,Capital,26.21651144409087,50.55862194874195,594,5,Budget,0.37
+Nike,City Centre Bahrain,Mall,Capital,26.220461387521866,50.56683087792278,583,6,Budget,0.47
+Adidas,Moda Mall,Mall,Capital,26.258001189381112,50.5789533448681,591,5,Budget,0.82
+Lacoste,Adliya Street,Street,Capital,26.226736994123197,50.562007157713076,272,15,Luxury,0.57
+Nike,Moda Mall,Mall,Capital,26.256581614215026,50.562512219583176,268,11,Mid-range,0.11
+Bershka,Seef Street,Street,Capital,26.21819942204927,50.58497995518573,790,4,Premium,0.69
+Reebok,Moda Mall,Mall,Capital,26.25377881525894,50.604004100697246,413,13,Premium,0.75
+Pull & Bear,Adliya Street,Street,Capital,26.21263555094402,50.59273324153401,369,9,Premium,0.88
+GAP,Diplomatic Area Street,Street,Capital,26.242044962190704,50.57245433053945,334,7,Premium,0.68
+H&M,City Centre Bahrain,Mall,Capital,26.20385966660865,50.60640381206098,756,8,Premium,0.2
+Massimo Dutti,Diplomatic Area Street,Street,Capital,26.238509788691292,50.61029446432374,324,5,Luxury,0.64
+New Balance,Bahrain World Trade Center,Mall,Capital,26.223482720586304,50.565088404771075,376,9,Mid-range,0.83
+Tommy Hilfiger,Bab Al Bahrain,Mall,Capital,26.25462979379535,50.567896792473675,430,1,Mid-range,0.32
+Calvin Klein,Moda Mall,Mall,Capital,26.20789373292199,50.56007922257774,359,4,Mid-range,0.42
+Reebok,Bab Al Bahrain,Mall,Capital,26.222220569024625,50.60267332199568,343,12,Luxury,0.85
+Adidas,Arad Fort Market,Mall,Muharraq,26.28077058063147,50.66980034574751,734,6,Luxury,0.73
+Pull & Bear,Seef Mall Muharraq,Mall,Muharraq,26.238824238287894,50.662018444239095,359,10,Luxury,0.34
+Pull & Bear,Arad Fort Market,Mall,Muharraq,26.236702126350075,50.643376943872525,256,7,Budget,0.34
+Massimo Dutti,Busaiteen Street,Street,Muharraq,26.230040194740965,50.66131815937246,562,4,Budget,0.89
+American Eagle,Hidd Street,Street,Muharraq,26.25042980797155,50.6738678247711,641,10,Budget,0.43
+Mango,Busaiteen Street,Street,Muharraq,26.240671171734373,50.65936009279657,283,5,Budget,0.3
+Bershka,Seef Mall Muharraq,Mall,Muharraq,26.28542090517404,50.67761085853802,315,6,Premium,0.33
+New Balance,Galali Street,Street,Muharraq,26.26571809377181,50.64852488714022,544,6,Premium,0.23
+Lacoste,Muharraq City Street,Street,Muharraq,26.254568344252718,50.65458069710706,407,8,Budget,0.81
+Bershka,Arad Fort Market,Mall,Muharraq,26.227951085422575,50.66871795161628,235,6,Budget,0.76
+Adidas,Galali Street,Street,Muharraq,26.25666910175672,50.65346524085466,473,7,Luxury,0.44
+Bershka,Dragon City,Mall,Muharraq,26.241173729090228,50.6621711191794,522,9,Premium,0.47
+Zara,Muharraq Central Market,Mall,Muharraq,26.28092162893827,50.67866221188043,730,1,Budget,0.77
+Reebok,Muharraq Central Market,Mall,Muharraq,26.241519622401746,50.67361883676597,551,8,Premium,0.57
+Bershka,Dragon City,Mall,Muharraq,26.269039973581094,50.65471132465525,774,5,Luxury,0.25
+Calvin Klein,Jasra Street,Street,Northern,26.198120596531375,50.472467491318774,164,6,Luxury,0.23
+GAP,El Mercado Village,Mall,Northern,26.17282666961556,50.473883015368905,655,3,Luxury,0.58
+American Eagle,Country Mall,Mall,Northern,26.179715669884246,50.49011959569913,773,7,Luxury,0.2
+Zara,Al Liwan,Mall,Northern,26.167622785038883,50.49160875798441,688,9,Mid-range,0.45
+Pull & Bear,El Mercado Village,Mall,Northern,26.194456038183528,50.49143402849917,396,10,Mid-range,0.49
+Bershka,Nakheel Centre,Mall,Southern,26.120289894709128,50.5506796128971,784,1,Mid-range,0.28
+Adidas,The Avenues,Mall,Southern,26.132387393866644,50.55946410095815,324,1,Premium,0.38
+Mango,Isa Town Street,Street,Southern,26.11860699301454,50.534754501444965,376,5,Mid-range,0.5
+H&M,The Avenues,Mall,Southern,26.11647416095275,50.54840724423399,665,5,Budget,0.82
+Adidas,Zallaq Street,Street,Southern,26.12854870962283,50.553961229943205,785,1,Premium,0.56
+Lacoste,The Avenues,Mall,Southern,26.10768026772834,50.54212371088064,348,1,Budget,0.62
+Banana Republic,Galleria Mall,Mall,Central,26.168981015815138,50.53064229236138,774,15,Mid-range,0.54
+Reebok,Isa Town Street,Street,Central,26.191222685517804,50.54187793553692,364,15,Budget,0.9
+Reebok,Dana Mall,Mall,Central,26.17956446579096,50.558935005885694,337,12,Budget,0.86
+Tommy Hilfiger,Oasis Mall,Mall,Central,26.21164594722816,50.55987218624317,792,13,Premium,0.3
+American Eagle,Isa Town Street,Street,Central,26.15848190073101,50.54051134114727,733,9,Luxury,0.89
+Tommy Hilfiger,Zinj Street,Street,Central,26.154190579693243,50.53878019470456,527,1,Mid-range,0.16
+Tommy Hilfiger,Dana Mall,Mall,Central,26.174293788254946,50.53072524569413,253,14,Budget,0.53
+Nike,Juffair Street,Street,Central,26.195944792206426,50.56779566490215,427,7,Budget,0.62
+Banana Republic,Juffair Street,Street,Central,26.192462110131103,50.53717731212972,210,2,Budget,0.46
